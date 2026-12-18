@@ -1,3 +1,8 @@
+---
+title: ListPilot 隐私政策
+permalink: /listpilot/privacy.html
+---
+
 # ListPilot 隐私政策
 
 生效日期：2026年12月18日
